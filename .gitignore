@@ -1,0 +1,48 @@
+# installs (SETUP.md rebuilds them)
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.bootstrap/
+
+# renders and outputs: your own work stays on your computer
+out/
+final/*
+!final/README.md
+!final/archive/
+final/archive/*
+!final/archive/.gitkeep
+!final/thumbnails/
+final/thumbnails/*
+!final/thumbnails/.gitkeep
+
+# episodes: only the fixture and the worked example are shared; yours stay local
+public/episodes/*
+!public/episodes/pipetest/
+!public/episodes/crush-time-traveler/
+# voice-overs and generated audio never go to GitHub
+public/episodes/**/*.wav
+public/episodes/**/*.mp3
+public/episodes/**/vo/
+public/episodes/**/vo_in/
+public/episodes/**/chunks.json
+public/episodes/**/voice_folder.json
+public/audio/*.wav
+
+# thumbnails: only the references and two example briefs are shared
+thumbnails/*/
+!thumbnails/refs/
+!thumbnails/swap-pilot/
+!thumbnails/crush-time-traveler/
+thumbnails/*/out/
+
+# Claude Code local state, and this person's own memories
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+docs/memory/local/
+
+# the owner's single-file packs
+project instructions.md
+Stickman Studio - collaborator.md
+
+*.log
