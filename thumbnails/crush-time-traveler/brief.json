@@ -1,0 +1,48 @@
+{
+  "topic": "What If Your Crush Was a Time Traveler?",
+  "context": "A 16-minute 'What If' cartoon episode. Alex (the orange-hoodie mascot) is a shy teenager. On a crowded subway a girl he has never met, Emma, smiles at him and says 'You're late again, Alex.' She knows his name, his favourite food and his childhood pet's name. She is a time traveler from the year 2036, sent back ten years by a glowing sci-fi wristwatch, and in her future she is his wife. She keeps predicting everything (his sprained ankle, movie endings), it gets weird, then a countdown on her watch says her time in the past is running out, and a message from future Alex says: don't let Emma leave. Emma is drawn in the same style as the mascot (perfectly round black head, minimal off-white eyes and mouth) plus her hair: a long, smooth, glossy black ponytail, so viewers read her as a girl at once. She wears a teal jacket. Her watch has a glowing cyan holographic face, rotating rings and odd little buttons.",
+  "variants": [
+    {
+      "id": "A",
+      "text": [
+        {
+          "text": "FUTURE",
+          "color": "white"
+        },
+        {
+          "text": "WIFE?!",
+          "color": "yellow"
+        }
+      ],
+      "scene": "Inside a crowded night subway carriage, purple-blue shadows with warm golden ceiling lights and city lights streaking past the windows. Foreground, huge in the right half of the frame: the orange-hoodie, white-sweatband mascot, head and shoulders, in total shock: eyes enormous and round, tiny pupils, jaw dropped, bright pink blush across both cheeks and a big sweat drop on his head. Just behind his shoulder, slightly smaller, Emma (round black head, long black ponytail, teal jacket) leans in with a calm, knowing, half-lidded little smile, lifting her wrist. Her glowing cyan time-travel wristwatch projects a small floating hologram between them: a wedding snapshot of the mascot in a black suit with a bow tie and Emma in a white veil, both happy, cyan and glittering. Other passengers are round-black-head stickmen in different-coloured hoodies, blurred in the background. Text block bottom-left: FUTURE (white) over WIFE?! (yellow, larger)."
+    },
+    {
+      "id": "B",
+      "text": [
+        {
+          "text": "SHE",
+          "color": "white"
+        },
+        {
+          "text": "KNOWS.",
+          "color": "yellow"
+        }
+      ],
+      "scene": "Same framing language as reference 1: an extreme close-up of the orange-hoodie, white-sweatband mascot's face filling the right two-thirds of the frame, eyes wide and nervous, one eyebrow up, an awkward wobbly smile, a big sweat drop, pink blush. From the left edge, Emma's black hand in a teal sleeve reaches in toward the viewer, wearing a glowing cyan sci-fi time-travel wristwatch with spinning holographic rings and odd buttons. Around the watch float small glowing cyan hologram icons of his secrets: a mint ice-cream cone, a little puppy, a football, a game controller and a heart. Faint clock-face and gear shapes swirl in the violet night background with warm city windows softly blurred. Text block bottom-left: SHE (white) over KNOWS. (yellow, larger)."
+    },
+    {
+      "id": "C",
+      "text": [
+        {
+          "text": "DON'T",
+          "color": "white"
+        },
+        {
+          "text": "GO.",
+          "color": "yellow"
+        }
+      ],
+      "scene": "Night city park at the edge of a glowing cyan time portal, purple sky, warm golden street lamp light on one side. Emma (round black head, long black ponytail, teal jacket) stands in the left-centre with her body starting to dissolve into glowing cyan particles and tiny clock shapes that drift up into the air, looking back over her shoulder with a sad, hopeful face; her wristwatch blazes cyan with a big glowing circular countdown ring that is almost empty. In the foreground on the right, big in the frame, the orange-hoodie, white-sweatband mascot lunges toward her with an outstretched hand, about to grab hers, eyebrows raised in desperation, eyes shining, mouth open mid-shout. Strong cyan rim light on both characters and drifting particles all around. Text block upper-left: DON'T (white) over GO. (yellow, larger)."
+    }
+  ]
+}
